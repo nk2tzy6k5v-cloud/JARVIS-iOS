@@ -1,0 +1,25 @@
+
+name: JARVIS
+
+options:
+  bundleIdPrefix: com.umar
+  deploymentTarget:
+    iOS: "16.0"
+
+targets:
+  JARVIS:
+    type: application
+    platform: iOS
+    sources:
+      - path: JARVISApp.swift
+      - path: ContentView.swift
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.umar.jarvis
+        PRODUCT_NAME: JARVIS
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UIStatusBarStyle: UIStatusBarStyleLightContent
+        GENERATE_INFOPLIST_FILE: YES
+        IPHONEOS_DEPLOYMENT_TARGET: "16.0"
